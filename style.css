@@ -4,7 +4,8 @@
   box-sizing: border-box;
 }
 body {
-  background-color: rgb(209, 21, 84);
+  /* background-color: rgb(209, 21, 84); */
+  background-color: purple;
   height: 100vh;
   display: flex;
   justify-content: center;
