@@ -1,5 +1,5 @@
 function insert(num) {
-  var calcular = document.getElementById("resultado").innerHTML;
+  var numero = document.getElementById("resultado").innerHTML;
   document.getElementById("resultado").innerHTML = numero + num;
 }
 function clean() {
